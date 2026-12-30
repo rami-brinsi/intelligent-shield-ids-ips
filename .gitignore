@@ -1,0 +1,45 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Logs and databases
+*.log
+*.jsonl
+*.db
+
+# Network captures
+*.pcap
+
+# Datasets and archives
+lab_data/
+old_model_backup/
+*.tgz
+*.tar.gz
+
+# Backup files
+*.bak
+*_backup.py
+main_before_*.py
+
+# Sensitive files
+.env
+relay_state.txt
+*.bak*
+# Local output / private settings
+relay_outbox/
+offline_results/
+*.env
+*.pcapng
+
+# IDE and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+.env.*
+!.env.example

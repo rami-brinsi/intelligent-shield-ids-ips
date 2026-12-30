@@ -1,0 +1,8 @@
+# Serialized-model versions observed in the supplied artifacts.
+scikit-learn==1.6.1
+xgboost==3.4.1
+numpy
+pandas
+joblib
+scapy
+flask
